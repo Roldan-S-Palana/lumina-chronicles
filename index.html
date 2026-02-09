@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Chronicles | Immersive Fantasy RPG</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Raleway:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Particle Background -->
+    <div class="particles" id="particles"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">
+            <span class="logo-icon">✧</span>
+            <span class="logo-text">LUMINA CHRONICLES</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#characters" class="nav-link">Characters</a></li>
+            <li><a href="#story" class="nav-link">Story</a></li>
+            <li><a href="#events" class="nav-link">Events</a></li>
+            <li><a href="#media" class="nav-link">Media</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="btn-play">Play Now</button>
+        </div>
+        <div class="nav-toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+            <div class="floating-elements">
+                <div class="floating-orbs"></div>
+                <div class="floating-orbs"></div>
+                <div class="floating-orbs"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">LUMINA</span>
+                <span class="title-line">CHRONICLES</span>
+            </h1>
+            <p class="hero-subtitle">Unveil the Secrets of the Eternal Realm</p>
+            <div class="hero-cta">
+                <button class="btn-primary">
+                    <span>Begin Your Journey</span>
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none"/>
+                    </svg>
+                </button>
+                <button class="btn-secondary">Watch Trailer</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll to Explore</span>
+        </div>
+    </section>
+
+    <!-- Characters Section -->
+    <section class="characters" id="characters">
+        <div class="section-header">
+            <h2 class="section-title">Heroes of Lumina</h2>
+            <p class="section-subtitle">Legendary warriors bound by fate</p>
+        </div>
+        <div class="characters-showcase">
+            <div class="character-slider" id="characterSlider">
+                <div class="character-card" data-character="aria">
+                    <div class="character-image">
+                        <div class="character-silhouette" style="--hue: 280;"></div>
+                    </div>
+                    <div class="character-info">
+                        <h3>Aria the Dawnbringer</h3>
+                        <p class="character-class">Light Mage</p>
+                        <p class="character-desc">Harnessing the power of the eternal sunrise</p>
+                    </div>
+                </div>
+                <div class="character-card" data-character="kael">
+                    <div class="character-image">
+                        <div class="character-silhouette" style="--hue: 200;"></div>
+                    </div>
+                    <div class="character-info">
+                        <h3>Kael Shadowwalker</h3>
+                        <p class="character-class">Assassin</p>
+                        <p class="character-desc">Master of the hidden realms</p>
+                    </div>
+                </div>
+                <div class="character-card" data-character="thora">
+                    <div class="character-image">
+                        <div class="character-silhouette" style="--hue: 30;"></div>
+                    </div>
+                    <div class="character-info">
+                        <h3>Thora Ironheart</h3>
+                        <p class="character-class">Guardian</p>
+                        <p class="character-desc">Unbreakable as the mountains</p>
+                    </div>
+                </div>
+                <div class="character-card" data-character="lyra">
+                    <div class="character-image">
+                        <div class="character-silhouette" style="--hue: 320;"></div>
+                    </div>
+                    <div class="character-info">
+                        <h3>Lyra Stormcaller</h3>
+                        <p class="character-class">Elementalist</p>
+                        <p class="character-desc">Commander of the tempest</p>
+                    </div>
+                </div>
+                <div class="character-card" data-character="vex">
+                    <div class="character-image">
+                        <div class="character-silhouette" style="--hue: 120;"></div>
+                    </div>
+                    <div class="character-info">
+                        <h3>Vex the Chaotic</h3>
+                        <p class="character-class">Wildcard</p>
+                        <p class="character-desc">Embracing the entropy of the void</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="character-nav">
+            <button class="nav-btn prev" id="prevChar">‹</button>
+            <button class="nav-btn next" id="nextChar">›</button>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story" id="story">
+        <div class="story-bg">
+            <div class="story-particles"></div>
+        </div>
+        <div class="story-content">
+            <div class="story-header">
+                <span class="chapter-label">Chapter I</span>
+                <h2 class="story-title">The Shattered Covenant</h2>
+            </div>
+            <div class="story-timeline">
+                <div class="timeline-item active">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>The Golden Age</h3>
+                        <p>When the five realms existed in harmony under the light of the Eternal Star.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>The Void Invasion</h3>
+                        <p>Darkness crept through the cracks, corrupting the land and its inhabitants.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>The Last Alliance</h3>
+                        <p>Heroes rose from every realm, united by hope to restore what was lost.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Your Legacy</h3>
+                        <p>The fate of Lumina rests in your hands. Will you be its savior or its doom?</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="events" id="events">
+        <div class="section-header">
+            <h2 class="section-title">Current Events</h2>
+            <p class="section-subtitle">Limited time adventures await</p>
+        </div>
+        <div class="events-grid">
+            <div class="event-card featured">
+                <div class="event-banner">
+                    <div class="event-banner-bg" style="--event-color: #ff6b6b;"></div>
+                    <span class="event-badge">Limited Time</span>
+                </div>
+                <div class="event-info">
+                    <h3>Festival of Lights</h3>
+                    <p>Celebrate the solstice with exclusive rewards and limited edition characters.</p>
+                    <div class="event-timer">
+                        <div class="timer-block">
+                            <span class="timer-value" id="days">12</span>
+                            <span class="timer-label">Days</span>
+                        </div>
+                        <div class="timer-block">
+                            <span class="timer-value" id="hours">08</span>
+                            <span class="timer-label">Hours</span>
+                        </div>
+                        <div class="timer-block">
+                            <span class="timer-value" id="minutes">45</span>
+                            <span class="timer-label">Minutes</span>
+                        </div>
+                        <div class="timer-block">
+                            <span class="timer-value" id="seconds">30</span>
+                            <span class="timer-label">Seconds</span>
+                        </div>
+                    </div>
+                    <button class="btn-event">Join Event</button>
+                </div>
+            </div>
+            <div class="event-card">
+                <div class="event-banner">
+                    <div class="event-banner-bg" style="--event-color: #4ecdc4;"></div>
+                    <span class="event-badge">New</span>
+                </div>
+                <div class="event-info">
+                    <h3>Abyss Challenge</h3>
+                    <p>Descend into the endless depths for rare loot and glory.</p>
+                    <button class="btn-event">Learn More</button>
+                </div>
+            </div>
+            <div class="event-card">
+                <div class="event-banner">
+                    <div class="event-banner-bg" style="--event-color: #ffe66d;"></div>
+                    <span class="event-badge">Weekly</span>
+                </div>
+                <div class="event-info">
+                    <h3>Guild Wars</h3>
+                    <p>Compete with your guild for territory control and exclusive titles.</p>
+                    <button class="btn-event">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Section -->
+    <section class="media" id="media">
+        <div class="section-header">
+            <h2 class="section-title">Media Gallery</h2>
+            <p class="section-subtitle">Witness the beauty of Lumina</p>
+        </div>
+        <div class="media-gallery">
+            <div class="media-item large">
+                <div class="media-placeholder" style="--aspect: 16/9;">
+                    <svg viewBox="0 0 24 24" width="48" height="48">
+                        <path d="M8 5v14l11-7z" fill="currentColor"/>
+                    </svg>
+                    <span>Official Launch Trailer</span>
+                </div>
+            </div>
+            <div class="media-item">
+                <div class="media-placeholder" style="--aspect: 1;">
+                    <svg viewBox="0 0 24 24" width="32" height="32">
+                        <path d="M8 5v14l11-7z" fill="currentColor"/>
+                    </svg>
+                    <span>Gameplay Preview</span>
+                </div>
+            </div>
+            <div class="media-item">
+                <div class="media-placeholder" style="--aspect: 1;">
+                    <svg viewBox="0 0 24 24" width="32" height="32">
+                        <path d="M8 5v14l11-7z" fill="currentColor"/>
+                    </svg>
+                    <span>Character Showcase</span>
+                </div>
+            </div>
+            <div class="media-item">
+                <div class="media-placeholder" style="--aspect: 1;">
+                    <svg viewBox="0 0 24 24" width="32" height="32">
+                        <path d="M8 5v14l11-7z" fill="currentColor"/>
+                    </svg>
+                    <span>Developer Diary</span>
+                </div>
+            </div>
+            <div class="media-item">
+                <div class="media-placeholder" style="--aspect: 1;">
+                    <svg viewBox="0 0 24 24" width="32" height="32">
+                        <path d="M8 5v14l11-7z" fill="currentColor"/>
+                    </svg>
+                    <span>OST Preview</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="logo-icon">✧</span>
+                <span class="logo-text">LUMINA CHRONICLES</span>
+            </div>
+            <div class="footer-links">
+                <a href="#">About</a>
+                <a href="#">Support</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <div class="footer-social">
+                <a href="#" class="social-link">Twitter</a>
+                <a href="#" class="social-link">Discord</a>
+                <a href="#" class="social-link">YouTube</a>
+                <a href="#" class="social-link">Instagram</a>
+            </div>
+            <p class="footer-copyright">© 2024 Lumina Chronicles. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
